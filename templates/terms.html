@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .legal { padding: 4rem 2rem; }
+    .legal-inner { max-width: 720px; margin: 0 auto; }
+    .legal-title { font-family: var(--font-display); font-size: 2.25rem; color: var(--ink); margin-bottom: 0.5rem; }
+    .legal-updated { font-size: 0.85rem; color: var(--ink-muted); margin-bottom: 2.5rem; }
+    .legal h2 { font-family: var(--font-display); font-size: 1.35rem; color: var(--ink); margin: 2rem 0 0.5rem; }
+    .legal p { color: var(--ink-muted); line-height: 1.7; }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="legal">
+    <div class="legal-inner">
+        <h1 class="legal-title">Terms and Conditions</h1>
+        <p class="legal-updated">Last updated: January 2027</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By creating an account or using Spendly, you agree to these Terms and Conditions. If you do not agree, please do not use the service.</p>
+
+        <h2>2. Use of Service</h2>
+        <p>Spendly is a personal expense tracking tool. You may use it to record and review your own spending. You agree not to misuse the service, attempt to access other users' data, interfere with its operation, or use it for any unlawful purpose. You are responsible for keeping your login credentials secure.</p>
+
+        <h2>3. User Data</h2>
+        <p>You retain ownership of the expense information you enter. We store it only to provide the service to you and do not sell it to third parties. You can ask for your data to be deleted by removing your account. Please see our Privacy Policy for details on how data is handled.</p>
+
+        <h2>4. Limitations of Liability</h2>
+        <p>Spendly is provided "as is" without warranties of any kind. It is a record-keeping aid and not financial, tax, or legal advice. To the fullest extent permitted by law, we are not liable for any loss or damage arising from your use of, or inability to use, the service, including data loss or inaccuracies in your records.</p>
+
+        <h2>5. Changes to Terms</h2>
+        <p>We may update these Terms from time to time. When we do, we will revise the "Last updated" date above. Continued use of Spendly after changes take effect means you accept the updated Terms.</p>
+    </div>
+</section>
+{% endblock %}
